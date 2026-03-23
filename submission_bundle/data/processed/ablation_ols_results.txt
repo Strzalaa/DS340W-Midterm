@@ -1,0 +1,38 @@
+
+=== full === ERROR: r_matrix performs f_test for using dimensions that are asymptotically non-normal
+
+=== no_political === ERROR: r_matrix performs f_test for using dimensions that are asymptotically non-normal
+
+=== no_housing === ERROR: r_matrix performs f_test for using dimensions that are asymptotically non-normal
+
+=== no_distance === ERROR: r_matrix performs f_test for using dimensions that are asymptotically non-normal
+
+=== only_gravity ===
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:               log_flow   R-squared:                       0.646
+Model:                            OLS   Adj. R-squared:                  0.545
+Method:                 Least Squares   F-statistic:                     8.438
+Date:                Sun, 22 Mar 2026   Prob (F-statistic):             0.0136
+Time:                        19:08:10   Log-Likelihood:                -2.2030
+No. Observations:                  10   AIC:                             10.41
+Df Residuals:                       7   BIC:                             11.31
+Df Model:                           2                                         
+Covariance Type:                  HC1                                         
+================================================================================
+                   coef    std err          z      P>|z|      [0.025      0.975]
+--------------------------------------------------------------------------------
+const            4.5107      0.535      8.426      0.000       3.461       5.560
+o_population  5.779e-07   1.43e-07      4.034      0.000    2.97e-07    8.59e-07
+d_population  3.804e-07   1.61e-07      2.366      0.018    6.53e-08    6.96e-07
+==============================================================================
+Omnibus:                        1.211   Durbin-Watson:                   1.706
+Prob(Omnibus):                  0.546   Jarque-Bera (JB):                0.878
+Skew:                           0.621   Prob(JB):                        0.645
+Kurtosis:                       2.247   Cond. No.                     1.36e+07
+==============================================================================
+
+Notes:
+[1] Standard Errors are heteroscedasticity robust (HC1)
+[2] The condition number is large, 1.36e+07. This might indicate that there are
+strong multicollinearity or other numerical problems.R-squared: 0.6458  N: 10

@@ -1,0 +1,115 @@
+GLM Poisson block knockouts (Layer 2 — same covariate family as scripts/05)
+
+=== full ===  (predictors: abs_diff_dem_two_party_share, abs_diff_log_pop_density, abs_diff_pct_nh_white, dest_more_dem, log_distance_km, log_o_population, log_d_population, dest_lower_rent_than_origin, dest_lower_rent_pressure_than_origin, dyadic_housing_gap, dyadic_affordability_gap, abs_diff_affordability_index)
+                 Generalized Linear Model Regression Results                  
+==============================================================================
+Dep. Variable:              n_returns   No. Observations:                   10
+Model:                            GLM   Df Residuals:                        0
+Model Family:                 Poisson   Df Model:                            9
+Link Function:                    Log   Scale:                          1.0000
+Method:                          IRLS   Log-Likelihood:                -41.081
+Date:                Sun, 22 Mar 2026   Deviance:                  -4.1473e-14
+Time:                        19:08:11   Pearson chi2:                 1.04e-14
+No. Iterations:                     5   Pseudo R-squ. (CS):              1.000
+Covariance Type:            nonrobust                                         
+========================================================================================================
+                                           coef    std err          z      P>|z|      [0.025      0.975]
+--------------------------------------------------------------------------------------------------------
+const                                  -34.2837      2.590    -13.236      0.000     -39.360     -29.207
+abs_diff_dem_two_party_share             1.1293      0.310      3.646      0.000       0.522       1.736
+abs_diff_log_pop_density                 0.0881      0.057      1.557      0.119      -0.023       0.199
+abs_diff_pct_nh_white                    1.1940      0.156      7.659      0.000       0.888       1.500
+dest_more_dem                        -1.817e-12   3.51e-13     -5.169      0.000   -2.51e-12   -1.13e-12
+log_o_population                         0.8032      0.044     18.442      0.000       0.718       0.889
+log_d_population                         1.9079      0.158     12.093      0.000       1.599       2.217
+dest_lower_rent_than_origin             -0.2911      0.087     -3.346      0.001      -0.462      -0.121
+dest_lower_rent_pressure_than_origin     0.5310      0.119      4.478      0.000       0.299       0.763
+dyadic_housing_gap                   -2.552e-06   4.84e-07     -5.268      0.000    -3.5e-06    -1.6e-06
+dyadic_affordability_gap                40.9416      5.511      7.428      0.000      30.139      51.744
+abs_diff_affordability_index           -46.5833      8.499     -5.481      0.000     -63.242     -29.925
+========================================================================================================
+Null deviance: 1783.5770  Deviance: -0.0000  N: 10
+
+=== no_political ===  (predictors: abs_diff_log_pop_density, abs_diff_pct_nh_white, log_distance_km, log_o_population, log_d_population, dest_lower_rent_than_origin, dest_lower_rent_pressure_than_origin, dyadic_housing_gap, dyadic_affordability_gap, abs_diff_affordability_index)
+                 Generalized Linear Model Regression Results                  
+==============================================================================
+Dep. Variable:              n_returns   No. Observations:                   10
+Model:                            GLM   Df Residuals:                        0
+Model Family:                 Poisson   Df Model:                            9
+Link Function:                    Log   Scale:                          1.0000
+Method:                          IRLS   Log-Likelihood:                -41.081
+Date:                Sun, 22 Mar 2026   Deviance:                   1.9474e-13
+Time:                        19:08:11   Pearson chi2:                 6.59e-16
+No. Iterations:                     5   Pseudo R-squ. (CS):              1.000
+Covariance Type:            nonrobust                                         
+========================================================================================================
+                                           coef    std err          z      P>|z|      [0.025      0.975]
+--------------------------------------------------------------------------------------------------------
+const                                  -73.8177     10.811     -6.828      0.000     -95.007     -52.629
+abs_diff_log_pop_density                -0.1799      0.113     -1.588      0.112      -0.402       0.042
+abs_diff_pct_nh_white                    4.1058      0.758      5.417      0.000       2.620       5.591
+log_o_population                         0.5719      0.089      6.458      0.000       0.398       0.745
+log_d_population                         4.7732      0.798      5.980      0.000       3.209       6.338
+dest_lower_rent_than_origin             -1.0195      0.230     -4.432      0.000      -1.470      -0.569
+dest_lower_rent_pressure_than_origin     1.1702      0.229      5.114      0.000       0.722       1.619
+dyadic_housing_gap                   -9.393e-06   1.88e-06     -5.000      0.000   -1.31e-05   -5.71e-06
+dyadic_affordability_gap               -95.4375     34.527     -2.764      0.006    -163.109     -27.766
+abs_diff_affordability_index          -137.1778     30.581     -4.486      0.000    -197.115     -77.240
+========================================================================================================
+Null deviance: 1783.5770  Deviance: 0.0000  N: 10
+
+=== no_housing ===  (predictors: abs_diff_dem_two_party_share, abs_diff_log_pop_density, abs_diff_pct_nh_white, dest_more_dem, log_distance_km, log_o_population, log_d_population)
+                 Generalized Linear Model Regression Results                  
+==============================================================================
+Dep. Variable:              n_returns   No. Observations:                   10
+Model:                            GLM   Df Residuals:                        4
+Model Family:                 Poisson   Df Model:                            5
+Link Function:                    Log   Scale:                          1.0000
+Method:                          IRLS   Log-Likelihood:                -110.21
+Date:                Sun, 22 Mar 2026   Deviance:                       138.26
+Time:                        19:08:11   Pearson chi2:                     123.
+No. Iterations:                     5   Pseudo R-squ. (CS):              1.000
+Covariance Type:            nonrobust                                         
+================================================================================================
+                                   coef    std err          z      P>|z|      [0.025      0.975]
+------------------------------------------------------------------------------------------------
+const                          -25.7799      0.834    -30.897      0.000     -27.415     -24.145
+abs_diff_dem_two_party_share     0.6951      0.225      3.089      0.002       0.254       1.136
+abs_diff_log_pop_density         0.3848      0.029     13.454      0.000       0.329       0.441
+abs_diff_pct_nh_white            1.4524      0.140     10.409      0.000       1.179       1.726
+dest_more_dem                 1.394e-15   1.43e-15      0.973      0.331   -1.41e-15     4.2e-15
+log_o_population                 0.8892      0.037     23.856      0.000       0.816       0.962
+log_d_population                 1.2337      0.041     29.878      0.000       1.153       1.315
+================================================================================================
+Null deviance: 1783.5770  Deviance: 138.2618  N: 10
+
+=== no_distance ===  (predictors: abs_diff_dem_two_party_share, abs_diff_log_pop_density, abs_diff_pct_nh_white, dest_more_dem, log_o_population, log_d_population, dest_lower_rent_than_origin, dest_lower_rent_pressure_than_origin, dyadic_housing_gap, dyadic_affordability_gap, abs_diff_affordability_index)
+                 Generalized Linear Model Regression Results                  
+==============================================================================
+Dep. Variable:              n_returns   No. Observations:                   10
+Model:                            GLM   Df Residuals:                        0
+Model Family:                 Poisson   Df Model:                            9
+Link Function:                    Log   Scale:                          1.0000
+Method:                          IRLS   Log-Likelihood:                -41.081
+Date:                Sun, 22 Mar 2026   Deviance:                  -4.1473e-14
+Time:                        19:08:11   Pearson chi2:                 1.04e-14
+No. Iterations:                     5   Pseudo R-squ. (CS):              1.000
+Covariance Type:            nonrobust                                         
+========================================================================================================
+                                           coef    std err          z      P>|z|      [0.025      0.975]
+--------------------------------------------------------------------------------------------------------
+const                                  -34.2837      2.590    -13.236      0.000     -39.360     -29.207
+abs_diff_dem_two_party_share             1.1293      0.310      3.646      0.000       0.522       1.736
+abs_diff_log_pop_density                 0.0881      0.057      1.557      0.119      -0.023       0.199
+abs_diff_pct_nh_white                    1.1940      0.156      7.659      0.000       0.888       1.500
+dest_more_dem                        -1.817e-12   3.51e-13     -5.169      0.000   -2.51e-12   -1.13e-12
+log_o_population                         0.8032      0.044     18.442      0.000       0.718       0.889
+log_d_population                         1.9079      0.158     12.093      0.000       1.599       2.217
+dest_lower_rent_than_origin             -0.2911      0.087     -3.346      0.001      -0.462      -0.121
+dest_lower_rent_pressure_than_origin     0.5310      0.119      4.478      0.000       0.299       0.763
+dyadic_housing_gap                   -2.552e-06   4.84e-07     -5.268      0.000    -3.5e-06    -1.6e-06
+dyadic_affordability_gap                40.9416      5.511      7.428      0.000      30.139      51.744
+abs_diff_affordability_index           -46.5833      8.499     -5.481      0.000     -63.242     -29.925
+========================================================================================================
+Null deviance: 1783.5770  Deviance: -0.0000  N: 10
+
