@@ -7,12 +7,14 @@ export MPLBACKEND=Agg
 
 : "${USE_SAMPLE_IRS:=}"
 : "${USE_SAMPLE_COVARIATES:=}"
+# Layer 3: auto|lgbm|sklearn_gbr|hist_gbrt — see scripts/04_housing_gbdt_county.py --help
+: "${HOUSING_BACKEND:=auto}"
 
 echo "Starting pipeline (04 before 03 so housing predictions exist for dyadic merge)..."
 
 python scripts/01_build_ny_fl_flows.py
 python scripts/02_fetch_county_covariates.py
-python scripts/04_housing_gbdt_county.py
+python scripts/04_housing_gbdt_county.py --backend "${HOUSING_BACKEND}"
 python scripts/03_merge_and_dyadic.py
 python scripts/05_sorting_and_regression.py
 python scripts/06_partisan_flow_figures.py
